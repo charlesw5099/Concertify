@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Put in your setlistfm setlist here!</title>
+    <link rel="stylesheet" type="text/css" href="/static/styles.css">
+</head>
+<body>
+    <h1 class="fade-element">Search for the setlist you'd like to convert into a playlist!</h1>
+    <p class="fade-element">Find concert setlists <a href="https://www.setlist.fm/">here</a></p>
+    <p>The entered url is <span id="display_url"></span></p>
+    <p id="message"></p>
+
+    <form id = "searchform">
+        <input type="text" id="user_url" name="setlistfm_url_field" placeholder="Enter setlist.fm url here">
+        <button id="submit_button" type="submit">Submit!</button>
+    </form>
+
+    <script src="/static/search.js"></script>
+</body>
+</html>
